@@ -1,0 +1,38 @@
+../rpi3/build/hikey960.mk:#    $(BR2_ROOTFS_OVERLAY)/etc/wpa_supplicant.conf before building
+../rpi3/build/hikey960.mk:BR2_ROOTFS_OVERLAY = $(ROOT)/build/br-ext/board/hikey960/overlay
+../rpi3/build/qemu_v8.mk:BR2_ROOTFS_OVERLAY = $(ROOT)/build/br-ext/board/qemu/overlay
+../rpi3/build/stm32mp1.mk:BR2_ROOTFS_OVERLAY=$(BREXT_BOARD_PATH)/overlay-rootfs-rpmb
+../rpi3/build/qemu.mk:BR2_ROOTFS_OVERLAY = $(ROOT)/build/br-ext/board/qemu/overlay
+../rpi3/build/fvp.mk:BR2_ROOTFS_OVERLAY = $(ROOT)/build/br-ext/board/fvp/overlay
+../rpi3/buildroot/system/Config.in:config BR2_ROOTFS_OVERLAY
+../rpi3/buildroot/support/testing/tests/core/test_rootfs_overlay.py:        BR2_ROOTFS_OVERLAY="{0}1 {0}2"
+../rpi3/buildroot/support/testing/tests/package/test_flutter.py:        BR2_ROOTFS_OVERLAY="{infra.filepath("tests/package/test_flutter/overlay")}"
+../rpi3/buildroot/support/testing/tests/package/test_fluidsynth.py:        BR2_ROOTFS_OVERLAY="{}"
+../rpi3/buildroot/support/testing/tests/package/test_nftables.py:        BR2_ROOTFS_OVERLAY="{}"
+../rpi3/buildroot/support/testing/tests/package/test_lxc.py:            BR2_ROOTFS_OVERLAY="{}"
+../rpi3/buildroot/support/testing/tests/package/test_weston.py:        BR2_ROOTFS_OVERLAY="{}"
+../rpi3/buildroot/support/testing/tests/package/test_acpica.py:        BR2_ROOTFS_OVERLAY="{}"
+../rpi3/buildroot/support/testing/tests/package/test_mender.py:        BR2_ROOTFS_OVERLAY="{}"
+../rpi3/buildroot/support/testing/tests/package/test_ola.py:        BR2_ROOTFS_OVERLAY="{}"
+../rpi3/buildroot/support/testing/tests/package/test_gnuradio.py:        BR2_ROOTFS_OVERLAY="{}"
+../rpi3/buildroot/support/testing/tests/package/test_tcl.py:        BR2_ROOTFS_OVERLAY="{infra.filepath("tests/package/test_tcl/rootfs-overlay")}"
+../rpi3/buildroot/support/testing/tests/package/test_z3.py:        BR2_ROOTFS_OVERLAY="{}"
+../rpi3/buildroot/support/testing/tests/package/test_glxinfo.py:        BR2_ROOTFS_OVERLAY="{}"
+../rpi3/buildroot/support/testing/tests/init/test_systemd.py:        BR2_ROOTFS_OVERLAY="{}"
+../rpi3/buildroot/support/testing/tests/init/test_systemd.py:        BR2_ROOTFS_OVERLAY="{}"
+../rpi3/buildroot/support/testing/tests/init/test_systemd.py:            r'^\s*BR2_ROOTFS_OVERLAY="(.*)"$',
+../rpi3/buildroot/support/testing/tests/init/test_systemd.py:            'BR2_ROOTFS_OVERLAY="\\1 {}"'.format(infra.filepath(overlaydir)),
+../rpi3/buildroot/output/build/buildroot-config/auto.conf:BR2_ROOTFS_OVERLAY=""
+../rpi3/buildroot/output/build/buildroot-config/autoconf.h:#define BR2_ROOTFS_OVERLAY ""
+../rpi3/buildroot/.config.old:BR2_ROOTFS_OVERLAY=""
+../rpi3/buildroot/.config:BR2_ROOTFS_OVERLAY=""
+../rpi3/buildroot/docs/manual/customize-quick-guide.adoc:   Set +BR2_ROOTFS_OVERLAY+
+../rpi3/buildroot/docs/manual/customize.adoc:     +BR2_ROOTFS_OVERLAY+)
+../rpi3/buildroot/docs/manual/customize-outside-br.adoc:BR2_ROOTFS_OVERLAY=$(BR2_EXTERNAL_BAR_42_PATH)/board/<boardname>/overlay/
+../rpi3/buildroot/docs/manual/customize-outside-br.adoc:  |     |BR2_ROOTFS_OVERLAY="$(BR2_EXTERNAL_BAR_42_PATH)/board/my-board/overlay/"
+../rpi3/buildroot/docs/manual/customize-rootfs.adoc:Root filesystem overlays (+BR2_ROOTFS_OVERLAY+)::
+../rpi3/buildroot/docs/manual/customize-rootfs.adoc:  feature, set config option +BR2_ROOTFS_OVERLAY+ (in the +System
+../rpi3/out-br/build/buildroot-config/auto.conf:BR2_ROOTFS_OVERLAY=""
+../rpi3/out-br/build/buildroot-config/autoconf.h:#define BR2_ROOTFS_OVERLAY ""
+../rpi3/out-br/.config.old:BR2_ROOTFS_OVERLAY=""
+../rpi3/out-br/.config:BR2_ROOTFS_OVERLAY=""
